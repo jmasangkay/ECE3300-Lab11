@@ -35,7 +35,7 @@ The purpose of this lab is to convert Morse code into ASCII characters using Ver
 ![Morse Decoder](Simulations/lab11-1.png)(https://github.com/jmasangkay/ECE3300-Lab11/blob/main/Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20180345.png)
 ### Shift Register
 ![Shift Register](Simulations/lab11-2.png)(https://github.com/jmasangkay/ECE3300-Lab11/blob/main/Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20180757.png)
-![Shift Register](Simulations/lab11-2.png)()
+![Shift Register](Simulations/lab11-2.png)(https://github.com/jmasangkay/ECE3300-Lab11/blob/main/Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20180829.png)
 
 ### Symbol Counter
 ![Symbol Counter](Simulations/lab11-3.png)()
