@@ -43,7 +43,7 @@ The purpose of this lab is to convert Morse code into ASCII characters using Ver
 
 ### Synchronous ROM
 ![Synchronous ROM](Simulations/lab11-4.png)(https://github.com/jmasangkay/ECE3300-Lab11/blob/main/Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20182015.png)
-![Synchronous ROM](Simulations/lab11-4.png)()
+![Synchronous ROM](Simulations/lab11-4.png)(https://github.com/jmasangkay/ECE3300-Lab11/blob/main/Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20182030.png)
 
 ### FIFO Buffer
 ![FIFO Buffer](Simulations/lab11-5.png)()
