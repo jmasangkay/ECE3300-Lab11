@@ -47,7 +47,7 @@ The purpose of this lab is to convert Morse code into ASCII characters using Ver
 
 ### FIFO Buffer
 ![FIFO Buffer](Simulations/lab11-5.png)(https://github.com/jmasangkay/ECE3300-Lab11/blob/main/Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20182511.png)
-![FIFO Buffer](Simulations/lab11-5.png)()
+![FIFO Buffer](Simulations/lab11-5.png)(https://github.com/jmasangkay/ECE3300-Lab11/blob/main/Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20182524.png)
 
 ### Top-Level Integration
 ![Top-Level Integration](Simulations/lab11-6.png)
