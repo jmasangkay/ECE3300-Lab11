@@ -28,30 +28,45 @@ The purpose of this lab is to convert Morse code into ASCII characters using Ver
 | LED0 | FIFO empty indicator |
 | LED1 | FIFO full indicator |
 
+
 ## Simulation Results
 
-### Morse Decoder
-![Morse Decoder](Simulations/lab11-1.png) (https://github.com/jmasangkay/ECE3300-Lab11/blob/main/Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20180314.png) 
-![Morse Decoder](Simulations/lab11-1.png)(https://github.com/jmasangkay/ECE3300-Lab11/blob/main/Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20180345.png)
-### Shift Register
-![Shift Register](Simulations/lab11-2.png)(https://github.com/jmasangkay/ECE3300-Lab11/blob/main/Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20180757.png)
-![Shift Register](Simulations/lab11-2.png)(https://github.com/jmasangkay/ECE3300-Lab11/blob/main/Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20180829.png)
+### Part 1: Morse Decoder (morse_decoder_2_tb.v)
 
-### Symbol Counter
-![Symbol Counter](Simulations/lab11-3.png)(https://github.com/jmasangkay/ECE3300-Lab11/blob/main/Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20181152.png)
-![Symbol Counter](Simulations/lab11-3.png)(https://github.com/jmasangkay/ECE3300-Lab11/blob/main/Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20181208.png)
+![Simulation 1](Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20180314.png)
 
-### Synchronous ROM
-![Synchronous ROM](Simulations/lab11-4.png)(https://github.com/jmasangkay/ECE3300-Lab11/blob/main/Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20182015.png)
-![Synchronous ROM](Simulations/lab11-4.png)(https://github.com/jmasangkay/ECE3300-Lab11/blob/main/Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20182030.png)
+![Simulation 2](Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20180345.png)
 
-### FIFO Buffer
-![FIFO Buffer](Simulations/lab11-5.png)(https://github.com/jmasangkay/ECE3300-Lab11/blob/main/Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20182511.png)
-![FIFO Buffer](Simulations/lab11-5.png)(https://github.com/jmasangkay/ECE3300-Lab11/blob/main/Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20182524.png)
+### Part 2: 5-bit Shift Register (shift_register_5bit_tb.v)
 
-### Top-Level Integration
-![Top-Level Integration](Simulations/lab11-6.png)(https://github.com/jmasangkay/ECE3300-Lab11/blob/main/Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20182851.png)
-![Top-Level Integration](Simulations/lab11-6.png)(https://github.com/jmasangkay/ECE3300-Lab11/blob/main/Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20182918.png)
+![Simulation 1](Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20180757.png)
+
+![Simulation 2](Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20180829.png)
+
+### Part 3: Symbol Counter (symbol_counter_tb.v)
+
+![Simulation 1](Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20181152.png)
+
+![Simulation 2](Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20181208.png)
+
+### Part 4: Synchronous ROM (synch_rom_tb.v)
+
+![Simulation 1](Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20182015.png)
+
+![Simulation 2](Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20182030.png)
+
+### Part 5: ASCII FIFO Buffer (ascii_fifo_tb.v)
+
+![Simulation 1](Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20182511.png)
+
+![Simulation 2](Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20182524.png)
+
+### Part 6: Top-Level Integration (morse_ascii_top_tb.v)
+
+![Simulation 1](Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20182851.png)
+
+![Simulation 2](Simulations/Simulation_Lab%2011/Screenshot%202026-12-09%20182918.png)
+
 
 ## FPGA Testing Results
 
